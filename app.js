@@ -81,6 +81,7 @@ let themePreference = ["system", "light", "dark"].includes(savedThemePreference)
   Define campos de texto editáveis que podem ser personalizados sem quebrar funcionalidade.
   Separa em grupos temáticos: Boas-vindas, Checklist, Ajuda rápida, Atalhos.
 */
+const homeFields = [
   { key: "welcomeKicker", group: "Boas-vindas", label: "Chamada", selector: "#home-welcome-kicker", maxLength: 100 },
   { key: "welcomeTitle", group: "Boas-vindas", label: "Título", selector: "#home-welcome-title", maxLength: 100 },
   { key: "welcomeSubtitle", group: "Boas-vindas", label: "Subtítulo", selector: "#home-welcome-subtitle", maxLength: 100 },
